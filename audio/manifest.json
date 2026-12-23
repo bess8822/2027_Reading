@@ -1,0 +1,1554 @@
+{
+  "version": 1,
+  "voice": "Sulafat",
+  "storyStyle": "story_vivid",
+  "expressiveVoice": true,
+  "generatedAt": "2026-12-23T00:25:55.708Z",
+  "entries": {
+    "s0_title": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 0,
+      "length": 255930
+    },
+    "s0_p0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 255930,
+      "length": 989370
+    },
+    "s0_p1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 1245300,
+      "length": 983610
+    },
+    "s0_p2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 2228910,
+      "length": 929850
+    },
+    "s0_p3": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 3158760,
+      "length": 860730
+    },
+    "s0_p4": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 4019490,
+      "length": 572730
+    },
+    "s0_p5": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 4592220,
+      "length": 323130
+    },
+    "s0_p6": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 4915350,
+      "length": 998970
+    },
+    "s0_p0_c0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 5914320,
+      "length": 129210
+    },
+    "s0_p0_c1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 6043530,
+      "length": 217530
+    },
+    "s0_p0_c2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 6261060,
+      "length": 140730
+    },
+    "s0_p0_c3": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 6401790,
+      "length": 165690
+    },
+    "s0_p0_c4": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 6567480,
+      "length": 213690
+    },
+    "s0_p0_c5": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 6781170,
+      "length": 106170
+    },
+    "s0_p0_c6": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 6887340,
+      "length": 96570
+    },
+    "s0_p0_c7": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 6983910,
+      "length": 181050
+    },
+    "s0_p1_c0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 7164960,
+      "length": 85050
+    },
+    "s0_p1_c1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 7250010,
+      "length": 129210
+    },
+    "s0_p1_c2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 7379220,
+      "length": 184890
+    },
+    "s0_p1_c3": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 7564110,
+      "length": 106170
+    },
+    "s0_p1_c4": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 7670280,
+      "length": 81210
+    },
+    "s0_p1_c5": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 7751490,
+      "length": 131130
+    },
+    "s0_p1_c6": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 7882620,
+      "length": 119610
+    },
+    "s0_p1_c7": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 8002230,
+      "length": 102330
+    },
+    "s0_p1_c8": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 8104560,
+      "length": 196410
+    },
+    "s0_p2_c0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 8300970,
+      "length": 85050
+    },
+    "s0_p2_c1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 8386020,
+      "length": 223290
+    },
+    "s0_p2_c2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 8609310,
+      "length": 200250
+    },
+    "s0_p2_c3": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 8809560,
+      "length": 186810
+    },
+    "s0_p2_c4": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 8996370,
+      "length": 154170
+    },
+    "s0_p2_c5": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 9150540,
+      "length": 223290
+    },
+    "s0_p3_c0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 9373830,
+      "length": 73530
+    },
+    "s0_p3_c1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 9447360,
+      "length": 159930
+    },
+    "s0_p3_c2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 9607290,
+      "length": 169530
+    },
+    "s0_p3_c3": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 9776820,
+      "length": 79290
+    },
+    "s0_p3_c4": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 9856110,
+      "length": 133050
+    },
+    "s0_p3_c5": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 9989160,
+      "length": 227130
+    },
+    "s0_p3_c6": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 10216290,
+      "length": 221370
+    },
+    "s0_p4_c0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 10437660,
+      "length": 100410
+    },
+    "s0_p4_c1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 10538070,
+      "length": 217530
+    },
+    "s0_p4_c2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 10755600,
+      "length": 69690
+    },
+    "s0_p4_c3": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 10825290,
+      "length": 133050
+    },
+    "s0_p4_c4": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 10958340,
+      "length": 175290
+    },
+    "s0_p5_c0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 11133630,
+      "length": 198330
+    },
+    "s0_p5_c1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 11331960,
+      "length": 140730
+    },
+    "s0_p6_c0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 11472690,
+      "length": 98490
+    },
+    "s0_p6_c1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 11571180,
+      "length": 92730
+    },
+    "s0_p6_c2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 11663910,
+      "length": 144570
+    },
+    "s0_p6_c3": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 11808480,
+      "length": 106170
+    },
+    "s0_p6_c4": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 11914650,
+      "length": 182970
+    },
+    "s0_p6_c5": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 12097620,
+      "length": 85050
+    },
+    "s0_p6_c6": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 12182670,
+      "length": 194490
+    },
+    "s0_p6_c7": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 12377160,
+      "length": 211770
+    },
+    "s0_p6_c8": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 12588930,
+      "length": 125370
+    },
+    "s1_title": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 12714300,
+      "length": 236730
+    },
+    "s1_p0": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 12951030,
+      "length": 776250
+    },
+    "s1_p1": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 13727280,
+      "length": 972090
+    },
+    "s1_p2": {
+      "bundle": "audio/bundle_1.bin",
+      "offset": 14699370,
+      "length": 762810
+    },
+    "s1_p3": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 0,
+      "length": 1010490
+    },
+    "s1_p4": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 1010490,
+      "length": 889530
+    },
+    "s1_p5": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 1900020,
+      "length": 503610
+    },
+    "s1_p0_c0": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 2403630,
+      "length": 129210
+    },
+    "s1_p0_c1": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 2532840,
+      "length": 198330
+    },
+    "s1_p0_c2": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 2731170,
+      "length": 188730
+    },
+    "s1_p0_c3": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 2919900,
+      "length": 252090
+    },
+    "s1_p0_c4": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 3171990,
+      "length": 227130
+    },
+    "s1_p1_c0": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 3399120,
+      "length": 177210
+    },
+    "s1_p1_c1": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 3576330,
+      "length": 79290
+    },
+    "s1_p1_c2": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 3655620,
+      "length": 211770
+    },
+    "s1_p1_c3": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 3867390,
+      "length": 188730
+    },
+    "s1_p1_c4": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 4056120,
+      "length": 140730
+    },
+    "s1_p1_c5": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 4196850,
+      "length": 121530
+    },
+    "s1_p1_c6": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 4318380,
+      "length": 182970
+    },
+    "s1_p2_c0": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 4501350,
+      "length": 129210
+    },
+    "s1_p2_c1": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 4630560,
+      "length": 142650
+    },
+    "s1_p2_c2": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 4773210,
+      "length": 146490
+    },
+    "s1_p2_c3": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 4919700,
+      "length": 81210
+    },
+    "s1_p2_c4": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 5000910,
+      "length": 150330
+    },
+    "s1_p2_c5": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 5151240,
+      "length": 190650
+    },
+    "s1_p3_c0": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 5341890,
+      "length": 152250
+    },
+    "s1_p3_c1": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 5494140,
+      "length": 123450
+    },
+    "s1_p3_c2": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 5617590,
+      "length": 161850
+    },
+    "s1_p3_c3": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 5779440,
+      "length": 90810
+    },
+    "s1_p3_c4": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 5870250,
+      "length": 277050
+    },
+    "s1_p3_c5": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 6147300,
+      "length": 198330
+    },
+    "s1_p3_c6": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 6345630,
+      "length": 96570
+    },
+    "s1_p3_c7": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 6442200,
+      "length": 192570
+    },
+    "s1_p4_c0": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 6634770,
+      "length": 156090
+    },
+    "s1_p4_c1": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 6790860,
+      "length": 179130
+    },
+    "s1_p4_c2": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 6969990,
+      "length": 144570
+    },
+    "s1_p4_c3": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 7114560,
+      "length": 79290
+    },
+    "s1_p4_c4": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 7193850,
+      "length": 161850
+    },
+    "s1_p4_c5": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 7355700,
+      "length": 113850
+    },
+    "s1_p4_c6": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 7469550,
+      "length": 163770
+    },
+    "s1_p4_c7": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 7633320,
+      "length": 156090
+    },
+    "s1_p5_c0": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 7789410,
+      "length": 140730
+    },
+    "s1_p5_c1": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 7930140,
+      "length": 125370
+    },
+    "s1_p5_c2": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8055510,
+      "length": 98490
+    },
+    "s1_p5_c3": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8154000,
+      "length": 215610
+    },
+    "w_shoemaker": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8369610,
+      "length": 67770
+    },
+    "w_leather": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8437380,
+      "length": 48570
+    },
+    "w_workbench": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8485950,
+      "length": 65850
+    },
+    "w_surprised": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8551800,
+      "length": 77370
+    },
+    "w_customer": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8629170,
+      "length": 54330
+    },
+    "w_prepared": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8683500,
+      "length": 54330
+    },
+    "w_business": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8737830,
+      "length": 60090
+    },
+    "w_successful": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8797920,
+      "length": 62010
+    },
+    "w_couple": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8859930,
+      "length": 121530
+    },
+    "w_awake": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 8981460,
+      "length": 58170
+    },
+    "w_discover": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9039630,
+      "length": 48570
+    },
+    "w_midnight": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9088200,
+      "length": 62010
+    },
+    "w_elves": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9150210,
+      "length": 56250
+    },
+    "w_amazement": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9206460,
+      "length": 75450
+    },
+    "w_clothes": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9281910,
+      "length": 62010
+    },
+    "w_delighted": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9343920,
+      "length": 60090
+    },
+    "w_returned": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9404010,
+      "length": 62010
+    },
+    "w_grateful": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9466020,
+      "length": 58170
+    },
+    "w_the": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9524190,
+      "length": 46650
+    },
+    "w_and": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9570840,
+      "length": 50490
+    },
+    "w_by": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9621330,
+      "length": 58170
+    },
+    "w_brothers": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9679500,
+      "length": 62010
+    },
+    "w_grimm": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9741510,
+      "length": 52410
+    },
+    "w_once": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9793920,
+      "length": 54330
+    },
+    "w_upon": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9848250,
+      "length": 54330
+    },
+    "w_a": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9902580,
+      "length": 44730
+    },
+    "w_time": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 9947310,
+      "length": 54330
+    },
+    "w_there": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10001640,
+      "length": 52410
+    },
+    "w_lived": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10054050,
+      "length": 58170
+    },
+    "w_poor": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10112220,
+      "length": 48570
+    },
+    "w_his": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10160790,
+      "length": 63930
+    },
+    "w_wife": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10224720,
+      "length": 54330
+    },
+    "w_they": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10279050,
+      "length": 46650
+    },
+    "w_had": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10325700,
+      "length": 44730
+    },
+    "w_very": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10370430,
+      "length": 58170
+    },
+    "w_little": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10428600,
+      "length": 48570
+    },
+    "w_money": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10477170,
+      "length": 54330
+    },
+    "w_enough": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10531500,
+      "length": 56250
+    },
+    "w_to": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10587750,
+      "length": 42810
+    },
+    "w_make": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10630560,
+      "length": 48570
+    },
+    "w_only": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10679130,
+      "length": 50490
+    },
+    "w_one": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10729620,
+      "length": 56250
+    },
+    "w_pair": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10785870,
+      "length": 48570
+    },
+    "w_of": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10834440,
+      "length": 46650
+    },
+    "w_shoes": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10881090,
+      "length": 60090
+    },
+    "w_evening": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10941180,
+      "length": 52410
+    },
+    "w_he": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 10993590,
+      "length": 44730
+    },
+    "w_cut": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11038320,
+      "length": 46650
+    },
+    "w_left": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11084970,
+      "length": 50490
+    },
+    "w_pieces": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11135460,
+      "length": 67770
+    },
+    "w_on": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11203230,
+      "length": 62010
+    },
+    "w_next": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11265240,
+      "length": 60090
+    },
+    "w_morning": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11325330,
+      "length": 48570
+    },
+    "w_was": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11373900,
+      "length": 60090
+    },
+    "w_find": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11433990,
+      "length": 60090
+    },
+    "w_beautiful": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11494080,
+      "length": 67770
+    },
+    "w_table": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11561850,
+      "length": 48570
+    },
+    "w_came": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11610420,
+      "length": 54330
+    },
+    "w_into": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11664750,
+      "length": 52410
+    },
+    "w_shop": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11717160,
+      "length": 60090
+    },
+    "w_loved": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11777250,
+      "length": 50490
+    },
+    "w_paid": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11827740,
+      "length": 50490
+    },
+    "w_good": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11878230,
+      "length": 48570
+    },
+    "w_price": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11926800,
+      "length": 50490
+    },
+    "w_for": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 11977290,
+      "length": 52410
+    },
+    "w_them": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12029700,
+      "length": 56250
+    },
+    "w_used": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12085950,
+      "length": 58170
+    },
+    "w_buy": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12144120,
+      "length": 54330
+    },
+    "w_more": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12198450,
+      "length": 46650
+    },
+    "w_it": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12245100,
+      "length": 46650
+    },
+    "w_two": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12291750,
+      "length": 44730
+    },
+    "w_pairs": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12336480,
+      "length": 67770
+    },
+    "w_surprise": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12404250,
+      "length": 69690
+    },
+    "w_were": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12473940,
+      "length": 38970
+    },
+    "w_ready": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12512910,
+      "length": 52410
+    },
+    "w_this": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12565320,
+      "length": 52410
+    },
+    "w_happened": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12617730,
+      "length": 58170
+    },
+    "w_night": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12675900,
+      "length": 50490
+    },
+    "w_after": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12726390,
+      "length": 50490
+    },
+    "w_soon": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12776880,
+      "length": 56250
+    },
+    "w_many": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12833130,
+      "length": 48570
+    },
+    "w_customers": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12881700,
+      "length": 65850
+    },
+    "w_became": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 12947550,
+      "length": 67770
+    },
+    "w_no": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13015320,
+      "length": 50490
+    },
+    "w_longer": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13065810,
+      "length": 54330
+    },
+    "w_worry": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13120140,
+      "length": 60090
+    },
+    "w_about": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13180230,
+      "length": 56250
+    },
+    "w_decided": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13236480,
+      "length": 58170
+    },
+    "w_stay": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13294650,
+      "length": 63930
+    },
+    "w_who": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13358580,
+      "length": 48570
+    },
+    "w_helping": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13407150,
+      "length": 63930
+    },
+    "w_at": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13471080,
+      "length": 56250
+    },
+    "w_tiny": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13527330,
+      "length": 60090
+    },
+    "w_appeared": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13587420,
+      "length": 60090
+    },
+    "w_quickly": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13647510,
+      "length": 54330
+    },
+    "w_made": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13701840,
+      "length": 52410
+    },
+    "w_with": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13754250,
+      "length": 48570
+    },
+    "w_their": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13802820,
+      "length": 50490
+    },
+    "w_hands": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13853310,
+      "length": 65850
+    },
+    "w_watched": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13919160,
+      "length": 54330
+    },
+    "w_in": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 13973490,
+      "length": 50490
+    },
+    "w_noticed": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14023980,
+      "length": 62010
+    },
+    "w_that": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14085990,
+      "length": 50490
+    },
+    "w_wore": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14136480,
+      "length": 46650
+    },
+    "w_old": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14183130,
+      "length": 50490
+    },
+    "w_thin": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14233620,
+      "length": 54330
+    },
+    "w_she": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14287950,
+      "length": 62010
+    },
+    "w_said": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14349960,
+      "length": 54330
+    },
+    "w_have": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14404290,
+      "length": 58170
+    },
+    "w_helped": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14462460,
+      "length": 56250
+    },
+    "w_us": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14518710,
+      "length": 50490
+    },
+    "w_so": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14569200,
+      "length": 46650
+    },
+    "w_much": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14615850,
+      "length": 60090
+    },
+    "w_we": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14675940,
+      "length": 38970
+    },
+    "w_should": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14714910,
+      "length": 56250
+    },
+    "w_warm": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14771160,
+      "length": 54330
+    },
+    "w_sets": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14825490,
+      "length": 63930
+    },
+    "w_when": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14889420,
+      "length": 62010
+    },
+    "w_arrived": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 14951430,
+      "length": 62010
+    },
+    "w_put": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15013440,
+      "length": 42810
+    },
+    "w_new": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15056250,
+      "length": 50490
+    },
+    "w_danced": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15106740,
+      "length": 58170
+    },
+    "w_happily": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15164910,
+      "length": 54330
+    },
+    "w_never": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15219240,
+      "length": 46650
+    },
+    "w_however": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15265890,
+      "length": 56250
+    },
+    "w_continued": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15322140,
+      "length": 58170
+    },
+    "w_working": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15380310,
+      "length": 56250
+    },
+    "w_hard": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15436560,
+      "length": 44730
+    },
+    "w_always": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15481290,
+      "length": 60090
+    },
+    "w_remembered": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15541380,
+      "length": 65850
+    },
+    "w_kind": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15607230,
+      "length": 56250
+    },
+    "w_hearts": {
+      "bundle": "audio/bundle_2.bin",
+      "offset": 15663480,
+      "length": 60090
+    },
+    "w_country": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 0,
+      "length": 52410
+    },
+    "w_quiet": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 52410,
+      "length": 52410
+    },
+    "w_field": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 104820,
+      "length": 60090
+    },
+    "w_berries": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 164910,
+      "length": 52410
+    },
+    "w_fresh": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 217320,
+      "length": 54330
+    },
+    "w_cousin": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 271650,
+      "length": 54330
+    },
+    "w_welcomed": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 325980,
+      "length": 62010
+    },
+    "w_shared": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 387990,
+      "length": 60090
+    },
+    "w_simple": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 448080,
+      "length": 52410
+    },
+    "w_delicious": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 500490,
+      "length": 62010
+    },
+    "w_kitchen": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 562500,
+      "length": 56250
+    },
+    "w_tasty": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 618750,
+      "length": 52410
+    },
+    "w_owner": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 671160,
+      "length": 52410
+    },
+    "w_mice": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 723570,
+      "length": 56250
+    },
+    "w_hole": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 779820,
+      "length": 44730
+    },
+    "w_chased": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 824550,
+      "length": 60090
+    },
+    "w_scared": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 884640,
+      "length": 69690
+    },
+    "w_peace": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 954330,
+      "length": 52410
+    },
+    "w_danger": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1006740,
+      "length": 54330
+    },
+    "w_safe": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1061070,
+      "length": 60090
+    },
+    "w_town": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1121160,
+      "length": 50490
+    },
+    "w_mouse": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1171650,
+      "length": 63930
+    },
+    "w_aesop": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1235580,
+      "length": 54330
+    },
+    "w_inside": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1289910,
+      "length": 71610
+    },
+    "w_tree": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1361520,
+      "length": 46650
+    },
+    "w_seeds": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1408170,
+      "length": 63930
+    },
+    "w_nuts": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1472100,
+      "length": 58170
+    },
+    "w_eat": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1530270,
+      "length": 44730
+    },
+    "w_air": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1575000,
+      "length": 54330
+    },
+    "w_days": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1629330,
+      "length": 69690
+    },
+    "w_day": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1699020,
+      "length": 58170
+    },
+    "w_visit": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1757190,
+      "length": 62010
+    },
+    "w_him": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1819200,
+      "length": 50490
+    },
+    "w_food": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1869690,
+      "length": 56250
+    },
+    "w_looked": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1925940,
+      "length": 56250
+    },
+    "w_why": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 1982190,
+      "length": 54330
+    },
+    "w_do": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2036520,
+      "length": 54330
+    },
+    "w_you": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2090850,
+      "length": 44730
+    },
+    "w_such": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2135580,
+      "length": 67770
+    },
+    "w_come": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2203350,
+      "length": 44730
+    },
+    "w_me": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2248080,
+      "length": 42810
+    },
+    "w_is": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2290890,
+      "length": 44730
+    },
+    "w_lots": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2335620,
+      "length": 52410
+    },
+    "w_few": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2388030,
+      "length": 46650
+    },
+    "w_later": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2434680,
+      "length": 48570
+    },
+    "w_went": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2483250,
+      "length": 54330
+    },
+    "w_big": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2537580,
+      "length": 56250
+    },
+    "w_house": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2593830,
+      "length": 54330
+    },
+    "w_took": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2648160,
+      "length": 52410
+    },
+    "w_saw": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2700570,
+      "length": 38970
+    },
+    "w_cheese": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2739540,
+      "length": 71610
+    },
+    "w_cake": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2811150,
+      "length": 33210
+    },
+    "w_things": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2844360,
+      "length": 56250
+    },
+    "w_just": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2900610,
+      "length": 56250
+    },
+    "w_as": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 2956860,
+      "length": 54330
+    },
+    "w_started": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3011190,
+      "length": 60090
+    },
+    "w_ran": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3071280,
+      "length": 48570
+    },
+    "w_small": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3119850,
+      "length": 69690
+    },
+    "w_hide": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3189540,
+      "length": 58170
+    },
+    "w_out": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3247710,
+      "length": 48570
+    },
+    "w_again": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3296280,
+      "length": 54330
+    },
+    "w_but": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3350610,
+      "length": 44730
+    },
+    "w_child": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3395340,
+      "length": 62010
+    },
+    "w_hid": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3457350,
+      "length": 44730
+    },
+    "w_then": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3502080,
+      "length": 52410
+    },
+    "w_cat": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3554490,
+      "length": 52410
+    },
+    "w_back": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3606900,
+      "length": 50490
+    },
+    "w_your": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3657390,
+      "length": 42810
+    },
+    "w_i": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3700200,
+      "length": 42810
+    },
+    "w_cannot": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3743010,
+      "length": 52410
+    },
+    "w_near": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3795420,
+      "length": 48570
+    },
+    "w_would": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3843990,
+      "length": 42810
+    },
+    "w_rather": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3886800,
+      "length": 52410
+    },
+    "w_home": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3939210,
+      "length": 52410
+    },
+    "w_goodbye": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 3991620,
+      "length": 50490
+    },
+    "w_from": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 4042110,
+      "length": 54330
+    },
+    "w_happy": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 4096440,
+      "length": 52410
+    },
+    "w_life": {
+      "bundle": "audio/bundle_3.bin",
+      "offset": 4148850,
+      "length": 56250
+    }
+  }
+}
